@@ -125,16 +125,16 @@ export default function AboutSection() {
               </div>
               {/* Floating badge */}
               <div className="absolute top-[38%] left-[52%] -translate-x-1/2 -translate-y-1/2 bg-gray-900 text-white text-[11px] font-semibold px-3.5 py-1.5 rounded-full shadow-lg shadow-gray-900/20 whitespace-nowrap z-10">
-                ✦ Pune, India
+                ✦ Baramati, India
               </div>
             </div>
           </Reveal>
 
           {/* Stats */}
           <div className="grid grid-cols-3 gap-4 pt-6 border-t border-gray-200">
-            <Stat value={33} suffix="+" label="Brands transformed" delay={0.1} />
-            <Stat value={100} suffix="%" label="Client happiness" delay={0.2} />
-            <Stat value={3} suffix="yrs" label="Studio experience" delay={0.3} />
+            <Stat value={3} suffix="+" label="Brands transformed" delay={0.1} />
+            <Stat value={98} suffix="%" label="Client happiness" delay={0.2} />
+            <Stat value={1} suffix="yrs" label="Studio experience" delay={0.3} />
           </div>
         </div>
       </div>

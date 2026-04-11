@@ -115,9 +115,9 @@ export default function AboutUsSection() {
   ]
 
   const stats = [
-    { icon: <Award />, value: 150, label: "Projects Completed", suffix: "+" },
-    { icon: <Users />, value: 1200, label: "Happy Clients", suffix: "+" },
-    { icon: <Calendar />, value: 12, label: "Years Experience", suffix: "" },
+    { icon: <Award />, value: 3, label: "Projects Completed", suffix: "+" },
+    { icon: <Users />, value: 3, label: "Happy Clients", suffix: "+" },
+    { icon: <Calendar />, value: 1, label: "Years Experience", suffix: "" },
     { icon: <TrendingUp />, value: 98, label: "Satisfaction Rate", suffix: "%" },
   ]
 

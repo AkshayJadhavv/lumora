@@ -5,6 +5,7 @@ import AboutSection from '@/components/sections/AboutSection'
 // import FeaturedWorkSection from '@/components/sections/FeaturedWorkSection'
 import { Feature73 } from "@/components/ui/feature-73";
 import ServicesSection from '@/components/sections/ServicesSection'
+import ProcessSection from "@/components/sections/ProcessSection";
 import TestimonialsSection from '@/components/sections/TestimonialsSection'
 import TeamSection from '@/components/sections/TeamSection'
 import CtaSection from '@/components/sections/CtaSection'
@@ -22,6 +23,7 @@ export default function HomePage() {
       {/* <FeaturedWorkSection /> */}
       <Feature73 />
       <ServicesSection />
+      <ProcessSection />
       <TestimonialsSection />
       <TeamSection />
       <CtaSection />

@@ -24,29 +24,29 @@ export default function ContactPage() {
   return (
     <>
       {/* Hero */}
-      <section className="pt-40 pb-20 max-w-[1400px] mx-auto px-6 md:px-10">
+      <section className="pt-40 pb-20 max-w-[1400px] mx-auto px-6 md:px-10 bg-white">
         <Reveal>
-          <p className="text-muted text-xs uppercase tracking-[0.25em] mb-6 flex items-center gap-3">
-            <span className="w-8 h-px bg-accent inline-block" />
-            Let&apos;s Talk
+          <p className="text-gray-500 text-xs uppercase tracking-[0.25em] mb-6 flex items-center gap-3">
+            <span className="w-8 h-px bg-gray-800 inline-block" />
+            Let's Talk
           </p>
         </Reveal>
         <Reveal delay={0.1}>
-          <h1 className="font-display font-bold text-[clamp(2.8rem,8vw,7rem)] leading-[0.95] tracking-tight text-foreground mb-6 max-w-3xl">
+          <h1 className="font-display font-bold text-[clamp(2.8rem,8vw,7rem)] leading-[0.95] tracking-tight text-gray-900 mb-6 max-w-3xl">
             Tell us about your{' '}
-            <span className="italic text-accent">brand.</span>
+            <span className="italic text-gray-700">brand.</span>
           </h1>
         </Reveal>
         <Reveal delay={0.15}>
-          <p className="text-muted text-base leading-relaxed max-w-xl">
-            Fill out the form below and we&apos;ll get back to you within 24 hours. If you&apos;d rather talk first, drop us an email at{' '}
-            <a href="mailto:hello@lumora.in" className="text-accent hover:underline">hello@lumora.in</a>.
+          <p className="text-gray-600 text-base leading-relaxed max-w-xl">
+            Fill out the form below and we'll get back to you within 24 hours. If you'd rather talk first, drop us an email at{' '}
+            <a href="mailto:hello@lumora.in" className="text-gray-700 hover:text-gray-900 hover:underline">hello@lumora.in</a>.
           </p>
         </Reveal>
       </section>
 
       {/* Form + Info */}
-      <section className="pb-28 max-w-[1400px] mx-auto px-6 md:px-10">
+      <section className="pb-28 max-w-[1400px] mx-auto px-6 md:px-10 bg-white">
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-16">
           {/* Form */}
           <Reveal>
@@ -64,7 +64,7 @@ export default function ContactPage() {
                       { label: 'Email address', key: 'email', type: 'email', placeholder: 'priya@example.com' },
                     ].map(field => (
                       <div key={field.key}>
-                        <label className="block text-muted text-xs uppercase tracking-widest mb-2">
+                        <label className="block text-gray-500 text-xs uppercase tracking-widest mb-2">
                           {field.label}
                         </label>
                         <input
@@ -73,7 +73,7 @@ export default function ContactPage() {
                           placeholder={field.placeholder}
                           value={form[field.key as keyof typeof form]}
                           onChange={e => setForm(prev => ({ ...prev, [field.key]: e.target.value }))}
-                          className="w-full bg-card border border-border/60 rounded-xl px-4 py-3.5 text-foreground text-sm placeholder:text-muted/50 focus:outline-none focus:border-accent transition-colors"
+                          className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 text-gray-900 text-sm placeholder:text-gray-400 focus:outline-none focus:border-gray-400 transition-colors"
                         />
                       </div>
                     ))}
@@ -81,7 +81,7 @@ export default function ContactPage() {
 
                   {/* Company */}
                   <div>
-                    <label className="block text-muted text-xs uppercase tracking-widest mb-2">
+                    <label className="block text-gray-500 text-xs uppercase tracking-widest mb-2">
                       Business / Brand name
                     </label>
                     <input
@@ -89,13 +89,13 @@ export default function ContactPage() {
                       placeholder="Rasa Restaurant, Bloom Boutique…"
                       value={form.company}
                       onChange={e => setForm(prev => ({ ...prev, company: e.target.value }))}
-                      className="w-full bg-card border border-border/60 rounded-xl px-4 py-3.5 text-foreground text-sm placeholder:text-muted/50 focus:outline-none focus:border-accent transition-colors"
+                      className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 text-gray-900 text-sm placeholder:text-gray-400 focus:outline-none focus:border-gray-400 transition-colors"
                     />
                   </div>
 
                   {/* Services */}
                   <div>
-                    <label className="block text-muted text-xs uppercase tracking-widest mb-4">
+                    <label className="block text-gray-500 text-xs uppercase tracking-widest mb-4">
                       What are you looking for?
                     </label>
                     <div className="flex flex-wrap gap-3">
@@ -106,8 +106,8 @@ export default function ContactPage() {
                           onClick={() => toggle(s)}
                           className={`px-4 py-2.5 rounded-full text-sm border transition-all duration-200 ${
                             selected.includes(s)
-                              ? 'bg-accent text-background border-accent'
-                              : 'border-border/60 text-muted hover:border-foreground/40 hover:text-foreground'
+                              ? 'bg-gray-900 text-white border-gray-900'
+                              : 'border-gray-300 text-gray-600 hover:border-gray-600 hover:text-gray-900'
                           }`}
                         >
                           {s}
@@ -118,7 +118,7 @@ export default function ContactPage() {
 
                   {/* Budget */}
                   <div>
-                    <label className="block text-muted text-xs uppercase tracking-widest mb-4">
+                    <label className="block text-gray-500 text-xs uppercase tracking-widest mb-4">
                       Approximate budget
                     </label>
                     <div className="flex flex-wrap gap-3">
@@ -129,8 +129,8 @@ export default function ContactPage() {
                           onClick={() => setBudget(b)}
                           className={`px-4 py-2.5 rounded-full text-sm border transition-all duration-200 ${
                             budget === b
-                              ? 'bg-accent text-background border-accent'
-                              : 'border-border/60 text-muted hover:border-foreground/40 hover:text-foreground'
+                              ? 'bg-gray-900 text-white border-gray-900'
+                              : 'border-gray-300 text-gray-600 hover:border-gray-600 hover:text-gray-900'
                           }`}
                         >
                           {b}
@@ -141,7 +141,7 @@ export default function ContactPage() {
 
                   {/* Message */}
                   <div>
-                    <label className="block text-muted text-xs uppercase tracking-widest mb-2">
+                    <label className="block text-gray-500 text-xs uppercase tracking-widest mb-2">
                       Tell us about your project
                     </label>
                     <textarea
@@ -150,14 +150,14 @@ export default function ContactPage() {
                       placeholder="What's the brand, what are you trying to achieve, any timeline…"
                       value={form.message}
                       onChange={e => setForm(prev => ({ ...prev, message: e.target.value }))}
-                      className="w-full bg-card border border-border/60 rounded-xl px-4 py-3.5 text-foreground text-sm placeholder:text-muted/50 focus:outline-none focus:border-accent transition-colors resize-none"
+                      className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3.5 text-gray-900 text-sm placeholder:text-gray-400 focus:outline-none focus:border-gray-400 transition-colors resize-none"
                     />
                   </div>
 
                   {/* Submit */}
                   <button
                     type="submit"
-                    className="pill-btn inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-accent text-background text-sm font-semibold tracking-wide"
+                    className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-gray-900 text-white text-sm font-semibold tracking-wide hover:bg-gray-800 transition-colors duration-300"
                   >
                     <span>Send message</span>
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" className="relative z-10">
@@ -171,19 +171,19 @@ export default function ContactPage() {
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-                  className="bg-card rounded-3xl border border-accent/30 p-12 text-center"
+                  className="bg-gray-50 rounded-3xl border border-gray-200 p-12 text-center"
                 >
-                  <div className="w-16 h-16 rounded-full bg-accent/20 flex items-center justify-center mx-auto mb-6">
-                    <span className="text-accent text-2xl">✦</span>
+                  <div className="w-16 h-16 rounded-full bg-gray-200 flex items-center justify-center mx-auto mb-6">
+                    <span className="text-gray-600 text-2xl">✦</span>
                   </div>
-                  <h3 className="font-display font-bold text-3xl text-foreground mb-4">
+                  <h3 className="font-display font-bold text-3xl text-gray-900 mb-4">
                     Message received!
                   </h3>
-                  <p className="text-muted text-sm leading-relaxed max-w-sm mx-auto">
-                    We&apos;ll review your brief and get back to you within 24 hours. In the meantime, feel free to browse our work.
+                  <p className="text-gray-600 text-sm leading-relaxed max-w-sm mx-auto">
+                    We'll review your brief and get back to you within 24 hours. In the meantime, feel free to browse our work.
                   </p>
                   <div className="mt-8 flex gap-3 justify-center">
-                    <a href="/work" className="pill-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-foreground/25 text-sm text-foreground">
+                    <a href="/work" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-gray-300 text-sm text-gray-700 hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-all duration-300">
                       <span>View our work</span>
                     </a>
                   </div>
@@ -195,37 +195,37 @@ export default function ContactPage() {
           {/* Info sidebar */}
           <Reveal delay={0.2} direction="left">
             <div className="space-y-8 lg:sticky lg:top-28">
-              <div className="bg-card rounded-2xl border border-border/40 p-6 space-y-6">
+              <div className="bg-gray-50 rounded-2xl border border-gray-200 p-6 space-y-6">
                 <div>
-                  <p className="text-muted text-xs uppercase tracking-widest mb-2">Email</p>
-                  <a href="mailto:hello@lumora.in" className="text-accent hover:underline text-sm font-medium">
+                  <p className="text-gray-500 text-xs uppercase tracking-widest mb-2">Email</p>
+                  <a href="mailto:hello@lumora.in" className="text-gray-700 hover:text-gray-900 text-sm font-medium">
                     hello@lumora.in
                   </a>
                 </div>
                 <div>
-                  <p className="text-muted text-xs uppercase tracking-widest mb-2">Phone</p>
-                  <a href="tel:+919876543210" className="text-foreground text-sm hover:text-accent transition-colors">
+                  <p className="text-gray-500 text-xs uppercase tracking-widest mb-2">Phone</p>
+                  <a href="tel:+919876543210" className="text-gray-900 text-sm hover:text-gray-700 transition-colors">
                     +91 98765 43210
                   </a>
                 </div>
                 <div>
-                  <p className="text-muted text-xs uppercase tracking-widest mb-2">Location</p>
-                  <p className="text-foreground text-sm">Pune, Maharashtra, India</p>
+                  <p className="text-gray-500 text-xs uppercase tracking-widest mb-2">Location</p>
+                  <p className="text-gray-900 text-sm">Pune, Maharashtra, India</p>
                 </div>
                 <div>
-                  <p className="text-muted text-xs uppercase tracking-widest mb-2">Response time</p>
-                  <p className="text-foreground text-sm">Within 24 hours</p>
+                  <p className="text-gray-500 text-xs uppercase tracking-widest mb-2">Response time</p>
+                  <p className="text-gray-900 text-sm">Within 24 hours</p>
                 </div>
               </div>
 
-              <div className="bg-card rounded-2xl border border-border/40 p-6">
-                <p className="text-foreground font-semibold text-sm mb-3">Follow our work</p>
+              <div className="bg-gray-50 rounded-2xl border border-gray-200 p-6">
+                <p className="text-gray-900 font-semibold text-sm mb-3">Follow our work</p>
                 <div className="space-y-2">
                   {['Instagram', 'Behance', 'LinkedIn'].map(p => (
                     <a
                       key={p}
                       href="#"
-                      className="flex items-center justify-between text-muted hover:text-accent text-sm py-2 border-b border-border/40 last:border-0 transition-colors group"
+                      className="flex items-center justify-between text-gray-500 hover:text-gray-900 text-sm py-2 border-b border-gray-200 last:border-0 transition-colors group"
                     >
                       {p}
                       <svg width="11" height="11" viewBox="0 0 14 14" fill="none" className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
